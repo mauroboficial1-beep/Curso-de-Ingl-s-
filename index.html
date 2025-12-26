@@ -1,0 +1,79 @@
+
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curso de Inglês - Oferta Especial</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+    }
+
+    body {
+      background: linear-gradient(135deg, #001f3f, #004080);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 600px;
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 40px 30px;
+      border-radius: 16px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.7);
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    .price {
+      font-size: 22px;
+      color: #ffcc00;
+      margin: 10px 0 30px;
+    }
+
+    .btn {
+      background-color: #00c851;
+      color: white;
+      padding: 18px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #007e33;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+ <h1>Curso de Inglês Básico Completo para Moçambicanos</h1>
+    <p class="price">De 190MT por apenas 69MT</p>
+    <button class="btn" onclick="comprarAgora()">Comprar agora</button>
+  </div>
+
+  <script>
+    function comprarAgora() {
+      const msg = "Preciso do curso de inglês básico completo";
+      window.open(`https://wa.me/258834456320?text=${encodeURIComponent(msg)}`, '_blank');
+    }
+  </script>
+</body>
+</html>
+```
